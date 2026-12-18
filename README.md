@@ -66,9 +66,19 @@ The product was developed to address operational challenges I experienced firsth
 
 Auto Insurance · Home Insurance · Commercial General Liability · Travel Insurance
 
+### Deployment & User Validation
+
+- Deployed on AWS EC2
+- Piloted by more than 10 insurance brokerage colleagues
+- Developed around real-world insurance brokerage workflows
+- Continuously improved through direct user feedback
+- Supports four insurance product categories
+
 ### Product Preview
 
-![Producer Assistant](./producer-assistant.webp.png)
+<p align="center">
+  <img src="./producer-assistant.webp.png" width="600" alt="Producer Assistant">
+</p>
 
 ---
 
@@ -97,7 +107,9 @@ Python · FastAPI · Microsoft Graph API · OAuth 2.0 · SQLite · HTML · CSS �
 
 ### Product Preview
 
-![Email Assistant](./email-assistant.webp.png)
+<p align="center">
+  <img src="./email-assistant.webp.png" width="600" alt="Email Assistant">
+</p>
 
 ---
 
@@ -164,17 +176,6 @@ Python · PySide6 · PyMuPDF · OCR · PDF Processing
 - Data and Marketing Analytics Certificate — University of British Columbia, Canada
 - Project Management Professional (PMP)
 - British Columbia General Insurance Licence
-
----
-
-## Current Interests
-
-- Applied AI and Intelligent Document Processing
-- Insurance and Financial Technology
-- AI-Enabled Enterprise Solutions
-- Business Workflow Automation
-- SaaS Implementation and Integration
-- Insurance Carrier Connectivity and Data Standardization
 
 ---
 
