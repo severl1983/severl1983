@@ -159,7 +159,8 @@ Python · PySide6 · PyMuPDF · OCR · PDF Processing
 
 ## Education & Certification
 
-- Master of Science — University of Kent, United Kingdom
+- BSc in Applied Mathematics —  Northwestern Polytechnical University, China
+- Postgraduate Diploma in Actuarial Science — University of Kent, United Kingdom
 - Data and Marketing Analytics Certificate — University of British Columbia, Canada
 - Project Management Professional (PMP)
 - British Columbia General Insurance Licence
