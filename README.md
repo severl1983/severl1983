@@ -1,12 +1,12 @@
 # Zhenzhi (George) Li
 
-### Founder & Product Developer at AIgentix Tech | PMP
+### Founder & Product Developer at Aigentix Tech | PMP
 
 **Insurance Technology · AI Applications · SaaS · Workflow Automation**
 
 📍 Vancouver, BC, Canada
 
-[LinkedIn](https://www.linkedin.com/in/zhenzhi-li-b27142214/) · [AIgentix Tech](https://aigentixtech.com)
+[LinkedIn](https://www.linkedin.com/in/zhenzhi-li-b27142214/) · [Aigentix Tech](https://aigentixtech.com)
 
 ---
 
@@ -16,7 +16,7 @@ I am an insurance and financial services professional who builds software soluti
 
 My background spans insurance brokerage, financial leasing, asset management, project management and software product development.
 
-As the founder of AIgentix Tech, I combine hands-on industry experience with AI-assisted software development to transform manual business processes into practical digital solutions.
+As the founder of Aigentix Tech, I combine hands-on industry experience with AI-assisted software development to transform manual business processes into practical digital solutions.
 
 My work covers the full product lifecycle, from identifying business requirements and designing workflows to application development, testing, deployment and continuous improvement based on user feedback.
 
@@ -182,7 +182,7 @@ Python · PySide6 · PyMuPDF · OCR · PDF Processing
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/zhenzhi-li-b27142214/)
-- [AIgentix Tech](https://aigentixtech.com)
+- [Aigentix Tech](https://aigentixtech.com)
 
 ---
 
